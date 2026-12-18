@@ -1,0 +1,24 @@
+name: ForexIndicator
+options:
+  bundleIdPrefix: app.forexindicator
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  ForexIndicator:
+    type: application
+    platform: iOS
+    sources: [App]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.forexindicator.ios
+        PRODUCT_NAME: forex-indicator
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "2"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_FILE: App/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: App/App.entitlements
+        # isi dengan Team ID akun Apple Developer yang mengunggah ke App Store (lihat README)
+        DEVELOPMENT_TEAM: ""
+        CODE_SIGN_STYLE: Automatic
